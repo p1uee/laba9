@@ -141,3 +141,48 @@
 
 23. запушили на удаленный репо ветку
 <img width="707" height="211" alt="Снимок экрана 2026-12-11 074125" src="https://github.com/user-attachments/assets/4cbad97e-5270-405c-8a0e-9ea6a642974b" />
+
+## Ветки и ff-merge
+
+1. создаем файл и проиндексируем, коммитим с сообщением
+2. файл сразу создали со словом hello
+3. создали ветку с именем feature/uppercase
+4. переключились на новую ветку
+<img width="912" height="318" alt="Снимок экрана 2026-12-11 080501" src="https://github.com/user-attachments/assets/6914135c-8e51-41f9-aa53-c67f7c377827" />
+
+5. смотрим вывод статуса
+<img width="663" height="95" alt="Снимок экрана 2026-12-11 080522" src="https://github.com/user-attachments/assets/59bdc22b-3184-4101-b224-9732c940ad33" />
+
+6. отредактировали файл так, чтобы содержал приветствие на верхнем регистре
+7. добавили файл и закоммитили
+8. посмотрели вывод git branch
+<img width="930" height="282" alt="Снимок экрана 2026-12-11 080838" src="https://github.com/user-attachments/assets/455f6957-030a-4a30-9ecf-23c99d8ab884" />
+
+9. посмотрели вывод git log --oneline --graph --all
+<img width="710" height="365" alt="Снимок экрана 2026-12-11 080923" src="https://github.com/user-attachments/assets/ae061a30-50bc-4d76-aa33-8a674e443d32" />
+
+10. переключились на главную ветку
+11. посмотрели содержимое файла
+<img width="606" height="175" alt="Снимок экрана 2026-12-11 081131" src="https://github.com/user-attachments/assets/62e7d940-fbbc-48ec-bc51-01d19188bbe8" />
+
+12. сравнение веток main и feature/uppercase
+<img width="612" height="177" alt="Снимок экрана 2026-12-11 081210" src="https://github.com/user-attachments/assets/95e2b81f-1dc3-4670-9c69-0bb70c6dd6de" />
+
+13. обьединение веток
+<img width="531" height="127" alt="Снимок экрана 2026-12-11 081442" src="https://github.com/user-attachments/assets/5c368565-1099-4b5b-a1fc-555b7fc1a0ab" />
+
+14. смотрим содержимое файла/ вышло hello > Hello
+<img width="445" height="75" alt="Снимок экрана 2026-12-11 081505" src="https://github.com/user-attachments/assets/2dbcb5a0-e4fc-4804-897f-5aae0d9462c8" />
+
+15. удаляем ветку feature/uppercase
+<img width="500" height="77" alt="Снимок экрана 2026-12-11 081712" src="https://github.com/user-attachments/assets/eac37906-b163-4cfe-a628-865caa92c077" />
+
+16. смерживание ветки mybranch в main
+<img width="911" height="225" alt="Снимок экрана 2026-12-11 081919" src="https://github.com/user-attachments/assets/6a5c7286-9280-4a46-a9f3-75e8b02c9574" />
+
+17. смотрим историю всех веток в репрозитории
+<img width="732" height="296" alt="Снимок экрана 2026-12-11 082329" src="https://github.com/user-attachments/assets/6edeb797-7189-4538-99da-aeaa6794dbc6" />
+
+18. запушили изменения ветки main на удаленное репо
+19. запушили документ с результатами моей работы
+<img width="712" height="401" alt="Снимок экрана 2026-12-11 082727" src="https://github.com/user-attachments/assets/159c8715-474c-485e-99e7-c50c2b4ea836" />
